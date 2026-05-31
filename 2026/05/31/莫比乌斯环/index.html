@@ -1,35 +1,310 @@
-extends includes/layout.pug
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  
+  
+  <title>莫比乌斯环 | 文集</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="description" content="有私设很喜欢这个概念，所以写了 Summary：莫比乌斯环，象征世界的普遍联系 -1- 2003年，徐海乔接听到了一个特殊的电话。接到电话的前一秒，徐海乔刚刚收到了上戏的录取通知书。 电话接通，他还没来得及说话，对面就传来了声音：“海乔？”很陌生的声音而且还带着点特殊的腔调，徐海乔实在没法把这声音跟记忆里的面孔对上号，他想可能是对方打错了电话，于是把手机从耳边拿开，刚想挂断，对面又传来了一句话。他">
+<meta property="og:type" content="article">
+<meta property="og:title" content="莫比乌斯环">
+<meta property="og:url" content="https://chalianglvxiu.github.io/2026/05/31/%E8%8E%AB%E6%AF%94%E4%B9%8C%E6%96%AF%E7%8E%AF/index.html">
+<meta property="og:site_name" content="文集">
+<meta property="og:description" content="有私设很喜欢这个概念，所以写了 Summary：莫比乌斯环，象征世界的普遍联系 -1- 2003年，徐海乔接听到了一个特殊的电话。接到电话的前一秒，徐海乔刚刚收到了上戏的录取通知书。 电话接通，他还没来得及说话，对面就传来了声音：“海乔？”很陌生的声音而且还带着点特殊的腔调，徐海乔实在没法把这声音跟记忆里的面孔对上号，他想可能是对方打错了电话，于是把手机从耳边拿开，刚想挂断，对面又传来了一句话。他">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2026-05-31T11:34:41.000Z">
+<meta property="article:modified_time" content="2026-05-31T11:43:12.447Z">
+<meta property="article:author" content="山茶">
+<meta property="article:tag" content="无差">
+<meta name="twitter:card" content="summary">
+  
+    <link rel="alternate" href="/atom.xml" title="文集" type="application/atom+xml">
+  
+  
+    <link rel="shortcut icon" href="/favicon.png">
+  
+  
+  
+<link rel="stylesheet" href="/css/style.css">
 
-block content
-  #post
-    if top_img === false
-      include includes/header/post-info.pug
+  
+    
+<link rel="stylesheet" href="/fancybox/jquery.fancybox.min.css">
 
-    article#article-container.container.post-content
-      if theme.noticeOutdate.enable && page.noticeOutdate !== false
-        include includes/post/outdate-notice.pug
-      else
-        !=page.content
-    include includes/post/post-copyright.pug
-    .tag_share
-      if (page.tags.length > 0 && theme.post_meta.post.tags)
-        .post-meta__tag-list
-          each item, index in page.tags.data
-            a(href=url_for(item.path)).post-meta__tags #[=item.name]
-      include includes/third-party/share/index.pug
+  
+  
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fork-awesome@1.2.0/css/fork-awesome.min.css">
 
-    if theme.reward.enable && theme.reward.QR_code
-      !=partial('includes/post/reward', {}, {cache: true})
+<meta name="generator" content="Hexo 8.1.2"></head>
 
-    //- ad
-    if theme.ad && theme.ad.post
-      .ads-wrap!=theme.ad.post
+<body>
+  <div id="container">
+    <div id="wrap">
+      <header id="header">
+  <div id="banner"></div>
+  <div id="header-outer" class="outer">
+    <div id="header-title" class="inner">
+      <h1 id="logo-wrap">
+        <a href="/" id="logo">文集</a>
+      </h1>
+      
+        <h2 id="subtitle-wrap">
+          <a href="/" id="subtitle">我的生命不过是温柔的疯狂</a>
+        </h2>
+      
+    </div>
+    <div id="header-inner" class="inner">
+      <nav id="main-nav">
+        <a id="main-nav-toggle" class="nav-icon"><span class="fa fa-bars"></span></a>
+        
+          <a class="main-nav-link" href="/">Home</a>
+        
+          <a class="main-nav-link" href="/archives">Archives</a>
+        
+      </nav>
+      <nav id="sub-nav">
+        
+        
+          <a class="nav-icon" href="/atom.xml" title="RSS 订阅"><span class="fa fa-rss"></span></a>
+        
+        <a class="nav-icon nav-search-btn" title="搜索"><span class="fa fa-search"></span></a>
+      </nav>
+      <div id="search-form-wrap">
+        <form action="//google.com/search" method="get" accept-charset="UTF-8" class="search-form"><input type="search" name="q" class="search-form-input" placeholder="搜索"><button type="submit" class="search-form-submit">&#xF002;</button><input type="hidden" name="sitesearch" value="https://chalianglvxiu.github.io"></form>
+      </div>
+    </div>
+  </div>
+</header>
 
-    if theme.post_pagination
-      include includes/pagination.pug
-    if theme.related_post && theme.related_post.enable
-      != related_posts(page,site.posts)
+      <div class="outer">
+        <section id="main"><article id="post-莫比乌斯环" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
+  <div class="article-meta">
+    <a href="/2026/05/31/%E8%8E%AB%E6%AF%94%E4%B9%8C%E6%96%AF%E7%8E%AF/" class="article-date">
+  <time class="dt-published" datetime="2026-05-31T11:34:41.000Z" itemprop="datePublished">2026-05-31</time>
+</a>
+    
+  </div>
+  <div class="article-inner">
+    
+    
+      <header class="article-header">
+        
+  
+    <h1 class="p-name article-title" itemprop="headline name">
+      莫比乌斯环
+    </h1>
+  
 
-    if page.comments !== false && theme.comments.use
-      - var commentsJsLoad = true
-      !=partial('includes/third-party/comments/index', {}, {cache: true})
+      </header>
+    
+    <div class="e-content article-entry" itemprop="articleBody">
+      
+        <p>有私设<br>很喜欢这个概念，所以写了</p>
+<p>Summary：<br>莫比乌斯环，象征世界的普遍联系</p>
+<p>-1-</p>
+<p>2003年，徐海乔接听到了一个特殊的电话。<br>接到电话的前一秒，徐海乔刚刚收到了上戏的录取通知书。</p>
+<p>电话接通，他还没来得及说话，对面就传来了声音：“海乔？”<br>很陌生的声音而且还带着点特殊的腔调，徐海乔实在没法把这声音跟记忆里的面孔对上号，他想可能是对方打错了电话，于是把手机从耳边拿开，刚想挂断，对面又传来了一句话。<br>他说：<br>“徐海乔，你还有另一个名字，叫徐垚，1983年生，今年的你在考上戏，算算日子，你今天收到了录取通知书，对吧？”</p>
+<p>徐海乔有些愣住，因为对方说的那些都是真的，而且他的录取通知书刚到手上，身边的所有人都还不知道。<br>他没说话，对方也不催着，过了好久，徐海乔才找回了自己的声音：“你是谁？”<br>对面笑了一下，回应了一句话后就把电话挂了。<br>那人说：<br>“我是谁不重要，我只是想打个电话跟你说，海乔，恭喜你踏出完成梦想的第一步。”</p>
+<p>电话被挂断了。<br>当晚，徐海乔躺在床上，毫无睡意，想了想，他坐了起来，拿起手机，给那通电话拨了过去。心脏伴随着拨号声的滴滴回响重重地搏动着，直到机械的女声响起：“对不起，您拨打的电话是空号……”<br>徐海乔没再听下去，直接结束了通话。</p>
+<p>天边微微亮起，徐海乔一夜无眠。</p>
+<p>-2-</p>
+<p>徐海乔再次接到那个人的电话是在他入学一个月后。<br>那段时间他正因为入学的一堆事宜而忙碌着，以至于他一开始没认出那串号码，直到那道声音响起，他想起了不久前的这个人。<br>“你好？”徐海乔有些不知道该说些什么，只能先打声招呼，毕竟对面什么信息都没给他。<br>“海乔，你好呀。”对面的声音在徐海乔听来有些高兴，他想对方今天或许遇到了什么好事，只是还不允许他多想，那人开口继续说着，“我想你现在应该有些忙碌，毕竟你刚开学不久，最近是不是很累啊。”<br>莫名地，徐海乔对那人产生了亲近的感觉，他觉得自己应该能把那些烦心事都说一遍，他这么想也就这么做了。</p>
+<p>徐海乔说了很多，说他刚入学有好多班会要开，说他的专业课老师太凶了，说他感觉有些融不进班级，好多好多，对面只是安静听着，直到他最后一句话落下，对面才重新传来了声音。<br>“我知道，我在，海乔，辛苦了。”</p>
+<p>徐海乔眨了下眼睛，下一秒，水珠在他扶着栏杆的手背上炸开，他颤着声音回应着：“你究竟是谁啊？你到底为什么会给我打电话？”<br>最后一点尾音被他的抽泣声模糊掉，但徐海乔很清晰地听到了对方答案。</p>
+<p>“我是谁这个问题以后会告诉你，至于为什么打电话给你，因为你是海乔，所以我会毫无理由地给你打电话、听你说话。”</p>
+<p>电话再一次挂断，徐海乔舔了舔唇，尝到了自己泪水的咸味。<br>他握着已经被挂断的电话，话语随着拂过他发丝的风散去。</p>
+<p>“请再一次给我来电吧。”</p>
+<p>-3-</p>
+<p>第三次通话是在2006年打过来的。<br>那时候，距离上一次联系已经过去三年。</p>
+<p>“喂？……”<br>“你为什么现在才给我打电话？你知不知道……”<br>对面的人刚传出一点点声音就被徐海乔打断了，从第二通电话结束后的每一天，他都在期待对面的再一次来电，他不是没试过回拨，只是每次都会跟第一次那样被机械声隔绝了幻想。</p>
+<p>“对不起，上一次通话结束后我去忙事情了，海乔，我错了，别生气了？”<br>对面的人小心翼翼的语气让徐海乔不知道该不该继续‘责怪’，不过好在对面的人像是知道了他的想法，好心地主动换了话题。<br>“你现在那边应该是2006年对吧？你应该正在决定要不要去参加《红楼梦中人》。”<br>跟之前的通话一样，对面的人总是知道他最近的想法和遇到的事情。<br>“嗯，但我还不确定要不要去。”<br>徐海乔让自己放松下来，靠在了椅背上，此时，外面的太阳还未曾完全西沉，那残阳宛如鲜血一般红艳，它的余晖映照得房间里弥漫着一种朦胧的红色光晕。窗户没有关好，轻柔的风溜了进来，将白色的窗纱高高吹起，那窗纱一次又一次地飘飞着，好几次都像是要拂到他的手边似的。<br>“去吧，海乔，你会收获很多的。”</p>
+<p>徐海乔垂下了眼，没拿手机的手掐着自己的大腿肉，他用的力很重，一下就泛起了红。<br>“我去，”他顿了一下才接着对另一边说，“但我希望你能告诉我你的名字。”</p>
+<p>沉默，很长的一段沉默。<br>徐海乔一边等着回答一边扯着自己嘴上的死皮，因为注意力大部分都在电话那头，当一点铁锈味传到口腔里的时候，才注意到自己嘴唇出了血，他伸手去够桌上的纸巾，按在伤口的那一刻，回答传来。<br>“我会说的，但不是这次，下一次，好吗？”</p>
+<p>他一手接着电话，一手按着纸巾，视线转移到了窗外，现在，外面的天色已然完全暗了下来，只能瞧见模糊的人影。风似乎又大了些许，窗纱在空中悠悠地飘荡着。窗外有一株老银杏树，在灰暗的天色里，这棵树愈发显得高大。那些没了叶子的树枝被风一吹，嘎嘎地作响。<br>“好。”</p>
+<p>徐海乔听见了自己的声音。<br>第三次通话结束，这串号码被他弄到了通讯录里。<br>他站起身，走到了那扇窗边，拿出一根烟，点燃，抽了起来。<br>黑暗里不见月色的踪影，风也不再将窗纱吹起。不知道是什么时候起，雨悄无声息地飘落，淅淅沥沥，毫无声息地打在树枝上，把枝干洗刷得有些发黑。外面的世界被蒙蒙细雨笼罩着，一片阴凉，显得些许寂寥。<br>过了很久，他拉开白色的窗纱，细雨飘进屋内，凉凉地打在他的身上。他往外面望去，由于下着雨，街上只有零星几个人在行走。手中的烟不知道什么时候熄灭，长长的烟灰堆积在了上面。<br>窗外的雨停了，风又不知道是在什么时候吹了起来，白色的窗纱开始随风飘荡。</p>
+<p>-4-</p>
+<p>2008年晚春，第四通电话来临。</p>
+<p>“你好。”<br>徐海乔接通，对面传来对他来说已经熟悉的声音。<br>“韦礼安，我叫韦礼安。”<br>“海乔，我来履行约定了。”<br>韦礼安笑着自我介绍，另一头的徐海乔听着，抓着手机的手用力地泛了白。<br>“快两年了。”<br>徐海乔简短地说了一句话，韦礼安却明白他的意思。<br>“海乔，我想你应该意识到了，我是来自未来的世界，我现在处于2031年。”韦礼安停了一下，才继续说下去，“打通你电话的刚开始我也是很神奇的，但后来我觉得世界上有很多事情都是不需要解释的，所以顺其自然吧。”</p>
+<p>徐海乔说不出话，接到电话的时候，他刚刚拍完戏份，返回剧组安排的房间。<br>现在的他一边接听着电话，一边眼睛紧紧盯着雪白墙皮上那几个残破的脚印。听到电话那头的解释后，他的神情有些慌张，匆忙抬起了头，却被那刺眼的白炽灯光刺得眼睛发热。再把视线移回来的时候，他的眼前已经变得湿润模糊了。<br>手中的手机像是着了火一般滚烫吓人，而因为手上的汗水，又变得滑腻腻的，仿佛下一秒就要从他的手中挣脱出去。<br>汗蒙住他眼睛时，他听到韦礼安说：“恭喜你，柳湘莲，或者也可以叫你杜丽娘？”</p>
+<p>柳湘莲，杜丽娘。<br>徐海乔觉得这两个称呼莫名被对方喊出了黏糊的感觉。<br>“好了，”徐海乔主动转移了话题，“那我们是什么关系呢？总觉得我们应该很亲近。”<br>“我们吗？”韦礼安笑了一下，给了他答案，“我们是未来很要好的朋友。”</p>
+<p>“只是朋友吗？”<br>徐海乔又开始无意识地撕嘴上的死皮，使了一下劲，沾着点血的嘴皮就撕了下来，痛感让他不自觉地“嘶”了一声。<br>“不准撕嘴皮。”<br>“可我觉得我们不应该只是朋友。”<br>两句话同时出现，徐海乔很清晰听到了韦礼安的停顿，所以他抢先开了口。<br>“好吧，我相信我们是朋友，那么，韦礼安，你应该不会对我撒谎的，对吧？”<br>“我……海乔……我只会对你撒一次谎。”<br>徐海乔没有开口回应，韦礼安自然也不敢再轻易开口。<br>这一瞬间，他们像是被世界隔离了出来。</p>
+<p>“好，我信你。”<br>徐海乔还是选择相信了韦礼安，即使他觉得对方可能隐瞒了些什么。<br>“那么，再见，海乔。”<br>“再见。”</p>
+<p>电话挂断，徐海乔把那串号码改成了“韦礼安”三个字。<br>“韦礼安。”<br>徐海乔小声呢喃着。</p>
+<p>-5-</p>
+<p>2010年的凌晨，电话铃声响起，徐海乔从睡梦中醒来，接听电话，韦礼安的声音穿越时空向他传来。</p>
+<p>“你那里还是2031年吗？我这里都已经是2010年了。”<br>徐海乔靠在床头问韦礼安，床边柜上的时针显示4∶17。<br>“对，我猜这可能是我们两个世界的时间流通不通吧。”<br>韦礼安又是带着笑意说的，自从上一次电话结束后，徐海乔秉着好奇心去搜了一下他的名字，结果真给自己搜到了对方。看到简介的那一刻，徐海乔真没想过自己一个演员居然会认识一个歌手，不过他又想了一下，韦礼安的声音确实很适合唱歌呢。<br>这样思绪一扯，他又想到了自己去搜对方照片的那天，虽然韦礼安在百度上有简介，但网上的照片可少了，最后还是在博客上找到了一张—对方在昏暗灯光下站着弹吉他，虽然看的不是太清，但按轮廓来说，还是蛮帅的。</p>
+<p>徐海乔有些好奇地问：“我们什么时候遇见的？”<br>韦礼安说：“2024年，我们在春天的最后一个月遇见的。”<br>“晚春啊，”徐海乔听着，对面隐隐约约传来一阵声音，“你那边有事？”<br>“不是啊，我在看你演的红楼梦。”<br>徐海乔怔住，随后整个人都有些羞耻。<br>“你跟我打电话为什么还要看我演的电视剧啊！”<br>“这很沉浸式啊。”<br>“韦礼安你那时候已经44岁了吧，这么幼稚的吗！”<br>“可是按你那边来算的话，我才23呢。”<br>“……”</p>
+<p>电话要挂断的时候，徐海乔喊住了韦礼安。<br>“海乔？怎么了？”<br>“韦礼安，你下次能跟我说下2031年的我是怎么样的吗？”<br>“当然。”<br>“那再见？”<br>“再见。”</p>
+<p>-6-</p>
+<p>第六通电话如约而至，这次是在2014年。</p>
+<p>“啊，都4年了哎。”<br>“你在2014年了？你现在在拍摄《花千骨》？”<br>“对啊。”<br>徐海乔这次先跟韦礼安讲了很多在片场拍摄的趣事，从之前的电话开始，一直都是韦礼安主动跟他说些什么分享些什么，所以这次徐海乔先跟韦礼安说了自己的生活碎片。</p>
+<p>就像很久之前他诉说上学期间烦恼的那样，韦礼安这次也是安静地听他说那些事情，直到他停下，开始问出他上次就提出的问题。<br>“2031年时候的我是什么样的啊？”徐海乔开了窗，风吹了进来，带走了些室内的热意。<br>“2031年的你嘛，”韦礼安沉默了一小会儿，轻轻笑了起来，“已经是个很成熟的人了，但生活里还是会很可爱，你和圈外的一个女生结了婚，生了一个小孩，小名是你很久之前就取好的“豆豆”，你那时候还有在接戏，没进组的时候就会约我们几个朋友一起聚餐什么的……”<br>徐海乔静默地听着韦礼安口中的那个自己，陌生又熟悉，但看起来已经完成他现在所有目标的徐海乔。</p>
+<p>“看起来那时候的我很幸福。”<br>韦礼安的话完，他给那些总结了起来。<br>“对，很幸福。”<br>“幸福”被韦礼安加重了音，可徐海乔却捏住了拳头，他这才发现自己的指尖在微微发颤。</p>
+<p>“海乔？海…”<br>“对不起，礼安，我可能要先挂了。”<br>话音落下，徐海乔没让韦礼安再说些什么，而是直接挂断了。</p>
+<p>手机有些发烫，徐海乔把手机盖在了房间里的桌子上。<br>他很早就换了新手机，第一时间就是把旧手机里的电话卡移到了新手机里。<br>徐海乔很期待韦礼安的来电。可是现在，徐海乔主动挂掉了那个他最期待的电话。<br>徐海乔就那样静静地坐着，一直坐到天边微微泛起亮光，房间里的灯光在逐渐明亮的天色下失去了作用，黑夜如同被擦拭得干干净净一般，毫无残留的痕迹。<br>他想起了最近几年搜到的现在的韦礼安创作的音乐，手机被他重新拿起，然后播放。</p>
+<p>“慢慢等慢慢等  等红灯变绿灯  慢慢等当你突然觉得冷  我会握着温暖在在这里等着……”</p>
+<p>-7-</p>
+<p>又是三年过去，徐海乔接到了第七通电话。<br>开始时，他们谁都没有说话，只是沉默着，通话里，他们只听得到彼此的呼吸声。</p>
+<p>“礼安，”徐海乔还是先开了口，“我希望接下来我问的每一个问题，你都要说实话。”<br>他深呼吸了一下，才又一次开口：“我真的还在演戏吗？”<br>“不是。”<br>“我真的结婚且有了孩子吗？”<br>“不是。”<br>“我们真的只是朋友关系吗？”<br>“不是。”</p>
+<p>徐海乔笑了，从烟盒里拿出一支烟，点燃，烟雾在黑暗里缠绕上升，外面下起了雨。<br>“我们是恋人。”<br>“是。”<br>韦礼安的声音低了很多。<br>“2031年的我呢？既然是同个电话，为什么2031年的我接不到电话？还是说我们分开了？”<br>韦礼安很长时间都没有说话，徐海乔就站在窗旁等着。<br>过了很久，带这些哑的声音传来。<br>“我们分开了。”<br>韦礼安还是给了他答案。<br>“你退圈了，不再演戏，去了一个我不知道的地方，谁都联系不上你。”</p>
+<p>“为什么骗我？”<br>“海乔，我很想你，我始终想着是不是因为我们成了恋人才有后来的这些事，如果我们不是恋人，那么你就应该会跟我上面说的那样，幸福、美满，符合所有人的预想。”<br>徐海乔狠狠吸了一口烟，一瞬间，只觉辛辣的感觉充满了整个胸腔，一时之间，他有些找不回自己想说的话。<br>电流发出微微的嘈杂声，在两人之间来回震荡，就像那些往昔的岁月在这小小的金属盒内不停回响。</p>
+<p>“所以，我们不该……”<br>“我还是想和你在一起，”徐海乔打断了他的话，“幸福或美满，只有我自己觉得才能算，其他人包括你，都不能来干预我的选择。”<br>烟被徐海乔提前掐断，颤着的声音也强制平稳了下来，他说：“我想，不论是现在的我，还是未来的我，更或者是和你第一次见面的我，都不会后悔和你在一起。”<br>对面沙哑地笑声传来，再接着，就是一阵熟悉的歌声：“慢慢等慢慢等  等红灯变绿灯  慢慢等当你突然觉得冷  我会握着温暖在在这里等着……”</p>
+<p>“再见，海乔。”<br>“再见，韦礼安，记得在未来等我。”</p>
+<p>-8-</p>
+<p>韦礼安从地上站起来，把白纱窗关了起来。<br>被徐海乔戳穿谎言的那一刻，他感到了莫名地轻松，但同时，又想起了很多场景。<br>往昔的每一个瞬间，都有徐海乔的身影。</p>
+<p>电话挂断地那一刻，他从记忆的深处抽离出来，整个人仿佛被夜的黑暗所淹没。风吹过，他有些发抖，眼睛干得要命。于是，他去关了窗，窗刚一关上，他就像死而复生那样，眼皮迟钝而缓慢地眨动了一下，下一秒，他发现有液体滴落<br>一滴、两滴，在手背上汇聚成一小片“湖泊”。</p>
+<p>不远处，他爱人的黑白照片被安置在桌上，笑容跟他们第一次见面一样，只是，他们再无法拥抱和亲吻。</p>
+<p>“海乔，七年后，我们就要见到了。”</p>
+<p>-9-</p>
+<p>2024年5月，披荆斩棘的哥哥们第四季的录制现场。<br>徐海乔在人群中听见了一道熟悉的声音，他转身去看，那个面孔出现在了他的面前。<br>就像他当初搜到的那张模糊的照片一样，很帅。</p>
+<p>“你好，徐海乔。”<br>“你好，韦礼安。”</p>
+<p>END</p>
+
+      
+    </div>
+    <footer class="article-footer">
+      <a data-url="https://chalianglvxiu.github.io/2026/05/31/%E8%8E%AB%E6%AF%94%E4%B9%8C%E6%96%AF%E7%8E%AF/" data-id="cuidwJ9Xy3ltWZMU8nxLykL7j" data-title="莫比乌斯环" class="article-share-link"><span class="fa fa-share">分享</span></a>
+      
+      
+      
+  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%E6%97%A0%E5%B7%AE/" rel="tag">无差</a></li></ul>
+
+    </footer>
+  </div>
+  
+    
+<nav id="article-nav">
+  
+    <a href="/2026/05/31/%E8%BF%87%E6%98%A5%E5%A4%A9/" id="article-nav-newer" class="article-nav-link-wrap">
+      <strong class="article-nav-caption">前一篇</strong>
+      <div class="article-nav-title">
+        
+          过春天
+        
+      </div>
+    </a>
+  
+  
+    <a href="/2026/05/31/%E6%9C%88%E4%BA%AE%E6%B2%89%E5%85%A5%E4%B8%8D%E6%AD%BB%E6%B2%B3/" id="article-nav-older" class="article-nav-link-wrap">
+      <strong class="article-nav-caption">后一篇</strong>
+      <div class="article-nav-title">月亮沉入不死河</div>
+    </a>
+  
+</nav>
+
+  
+</article>
+
+
+</section>
+        
+          <aside id="sidebar">
+  
+    
+
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">标签</h3>
+    <div class="widget">
+      <ul class="tag-list" itemprop="keywords"><li class="tag-list-item"><a class="tag-list-link" href="/tags/%E4%B9%94%E9%B8%9F/" rel="tag">乔鸟</a></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/%E6%97%A0%E5%B7%AE/" rel="tag">无差</a></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/%E6%97%A0%E5%B7%AE-%E4%B9%94%E9%B8%9F/" rel="tag">无差 乔鸟</a></li></ul>
+    </div>
+  </div>
+
+
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">标签云</h3>
+    <div class="widget tagcloud">
+      <a href="/tags/%E4%B9%94%E9%B8%9F/" style="font-size: 15px;">乔鸟</a> <a href="/tags/%E6%97%A0%E5%B7%AE/" style="font-size: 20px;">无差</a> <a href="/tags/%E6%97%A0%E5%B7%AE-%E4%B9%94%E9%B8%9F/" style="font-size: 10px;">无差 乔鸟</a>
+    </div>
+  </div>
+
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">归档</h3>
+    <div class="widget">
+      <ul class="archive-list"><li class="archive-list-item"><a class="archive-list-link" href="/archives/2026/05/">五月 2026</a></li></ul>
+    </div>
+  </div>
+
+
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">最新文章</h3>
+    <div class="widget">
+      <ul>
+        
+          <li>
+            <a href="/2026/05/31/%E6%9C%AA%E5%91%BD%E5%90%8D/">未命名</a>
+          </li>
+        
+          <li>
+            <a href="/2026/05/31/%E5%87%84%E7%BE%8E%E5%9C%B0/">凄美地</a>
+          </li>
+        
+          <li>
+            <a href="/2026/05/31/%E5%B9%B2%E6%B6%B8%E5%9C%B0/">干涸地</a>
+          </li>
+        
+          <li>
+            <a href="/2026/05/31/%E9%AB%98%E5%8F%B0%E9%AB%98%E5%8F%B0/">高台高台</a>
+          </li>
+        
+          <li>
+            <a href="/2026/05/31/%E6%98%A5%E7%A7%8B/">春秋</a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+
+  
+</aside>
+        
+      </div>
+      <footer id="footer">
+  
+  <div class="outer">
+    <div id="footer-info" class="inner">
+      
+      &copy; 2026 山茶<br>
+      Powered by <a href="https://hexo.io/" target="_blank">Hexo</a>
+    </div>
+  </div>
+</footer>
+
+    </div>
+    <nav id="mobile-nav">
+  
+    <a href="/" class="mobile-nav-link">Home</a>
+  
+    <a href="/archives" class="mobile-nav-link">Archives</a>
+  
+</nav>
+    
+
+
+<script src="/js/jquery-3.6.4.min.js"></script>
+
+
+
+  
+<script src="/fancybox/jquery.fancybox.min.js"></script>
+
+
+
+
+<script src="/js/script.js"></script>
+
+
+
+
+
+  </div>
+</body>
+</html>
