@@ -1,280 +1,35 @@
-<!DOCTYPE html>
-<html>
-<head>
-  <meta charset="utf-8">
-  
-  
-  <title>似曾 | Hexo</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  <meta name="description" content="徐海乔 韦礼安左右无差现背  已婚事实适配bgm：似曾——韦礼安 00 未曾真个 似曾销魂未曾意会 似曾动心你  为何只能是我梦中的人？你  为何只能叫我把假当真？当真？有些梦和有些梦有些人和有些人 01 最后一期录制的时候，所有人都重返了舞台，灯光下，韦礼安看见了徐海乔的眼睛，在凝视之下，那双眼睛，如那曾经流溢波子汽水的瓶底的珠子，在光线的折射下被泛起阵阵波澜。可当徐海乔转头看向他时，韦礼安却转">
-<meta property="og:type" content="article">
-<meta property="og:title" content="似曾">
-<meta property="og:url" content="http://example.com/2026/05/31/%E6%88%91%E7%9A%84%E7%AC%AC%E4%B8%80%E7%AF%87%E5%8D%9A%E5%AE%A2/index.html">
-<meta property="og:site_name" content="Hexo">
-<meta property="og:description" content="徐海乔 韦礼安左右无差现背  已婚事实适配bgm：似曾——韦礼安 00 未曾真个 似曾销魂未曾意会 似曾动心你  为何只能是我梦中的人？你  为何只能叫我把假当真？当真？有些梦和有些梦有些人和有些人 01 最后一期录制的时候，所有人都重返了舞台，灯光下，韦礼安看见了徐海乔的眼睛，在凝视之下，那双眼睛，如那曾经流溢波子汽水的瓶底的珠子，在光线的折射下被泛起阵阵波澜。可当徐海乔转头看向他时，韦礼安却转">
-<meta property="og:locale" content="en_US">
-<meta property="article:published_time" content="2026-05-31T10:56:24.000Z">
-<meta property="article:modified_time" content="2026-05-31T11:02:01.933Z">
-<meta property="article:author" content="John Doe">
-<meta property="article:tag" content="无差">
-<meta name="twitter:card" content="summary">
-  
-    <link rel="alternate" href="/atom.xml" title="Hexo" type="application/atom+xml">
-  
-  
-    <link rel="shortcut icon" href="/favicon.png">
-  
-  
-  
-<link rel="stylesheet" href="/css/style.css">
+extends includes/layout.pug
 
-  
-    
-<link rel="stylesheet" href="/fancybox/jquery.fancybox.min.css">
+block content
+  #post
+    if top_img === false
+      include includes/header/post-info.pug
 
-  
-  
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fork-awesome@1.2.0/css/fork-awesome.min.css">
+    article#article-container.container.post-content
+      if theme.noticeOutdate.enable && page.noticeOutdate !== false
+        include includes/post/outdate-notice.pug
+      else
+        !=page.content
+    include includes/post/post-copyright.pug
+    .tag_share
+      if (page.tags.length > 0 && theme.post_meta.post.tags)
+        .post-meta__tag-list
+          each item, index in page.tags.data
+            a(href=url_for(item.path)).post-meta__tags #[=item.name]
+      include includes/third-party/share/index.pug
 
-<meta name="generator" content="Hexo 8.1.2"></head>
+    if theme.reward.enable && theme.reward.QR_code
+      !=partial('includes/post/reward', {}, {cache: true})
 
-<body>
-  <div id="container">
-    <div id="wrap">
-      <header id="header">
-  <div id="banner"></div>
-  <div id="header-outer" class="outer">
-    <div id="header-title" class="inner">
-      <h1 id="logo-wrap">
-        <a href="/" id="logo">Hexo</a>
-      </h1>
-      
-    </div>
-    <div id="header-inner" class="inner">
-      <nav id="main-nav">
-        <a id="main-nav-toggle" class="nav-icon"><span class="fa fa-bars"></span></a>
-        
-          <a class="main-nav-link" href="/">Home</a>
-        
-          <a class="main-nav-link" href="/archives">Archives</a>
-        
-      </nav>
-      <nav id="sub-nav">
-        
-        
-          <a class="nav-icon" href="/atom.xml" title="RSS Feed"><span class="fa fa-rss"></span></a>
-        
-        <a class="nav-icon nav-search-btn" title="Search"><span class="fa fa-search"></span></a>
-      </nav>
-      <div id="search-form-wrap">
-        <form action="//google.com/search" method="get" accept-charset="UTF-8" class="search-form"><input type="search" name="q" class="search-form-input" placeholder="Search"><button type="submit" class="search-form-submit">&#xF002;</button><input type="hidden" name="sitesearch" value="http://example.com"></form>
-      </div>
-    </div>
-  </div>
-</header>
+    //- ad
+    if theme.ad && theme.ad.post
+      .ads-wrap!=theme.ad.post
 
-      <div class="outer">
-        <section id="main"><article id="post-我的第一篇博客" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
-  <div class="article-meta">
-    <a href="/2026/05/31/%E6%88%91%E7%9A%84%E7%AC%AC%E4%B8%80%E7%AF%87%E5%8D%9A%E5%AE%A2/" class="article-date">
-  <time class="dt-published" datetime="2026-05-31T10:56:24.000Z" itemprop="datePublished">2026-05-31</time>
-</a>
-    
-  </div>
-  <div class="article-inner">
-    
-    
-      <header class="article-header">
-        
-  
-    <h1 class="p-name article-title" itemprop="headline name">
-      似曾
-    </h1>
-  
+    if theme.post_pagination
+      include includes/pagination.pug
+    if theme.related_post && theme.related_post.enable
+      != related_posts(page,site.posts)
 
-      </header>
-    
-    <div class="e-content article-entry" itemprop="articleBody">
-      
-        <p>徐海乔 韦礼安<br>左右无差<br>现背  已婚事实<br>适配bgm：似曾——韦礼安</p>
-<p>00</p>
-<p>未曾真个 似曾销魂<br>未曾意会 似曾动心<br>你  为何只能是我梦中的人？<br>你  为何只能叫我把假当真？当真？<br>有些梦和有些梦<br>有些人和有些人</p>
-<p>01</p>
-<p>最后一期录制的时候，所有人都重返了舞台，灯光下，韦礼安看见了徐海乔的眼睛，在凝视之下，那双眼睛，如那曾经流溢波子汽水的瓶底的珠子，在光线的折射下被泛起阵阵波澜。<br>可当徐海乔转头看向他时，韦礼安却转了头。<br>韦礼安知道，无论他如何逃避，他都无法避开徐海乔的目光，也无法避开自己内心的那份情感。</p>
-<p>这份情感，就像一段未了的曲。<br>没有开头，怎会有结尾。</p>
-<p>02</p>
-<p>庆功宴上，韦礼安坐在椅子上看着其他的人觥筹交错，屏幕亮起的时候他还有些懵，他点开来看，是徐海乔发的。<br>——韦礼安，要出去走走吗？<br>韦礼安抬头看去，目光穿越了人群，不远处的桌子上，徐海乔坐着，笑着向他挥手。<br>如果是别人，韦礼安都会毫不犹豫地答应。<br>但这个人是徐海乔，而这是他在回台湾前的最后一晚。<br>韦礼安点开键盘，低下头躲开了徐海乔的笑，在对话框里想了两分钟，最后才打下了一个字。<br>——好。</p>
-<p>03</p>
-<p>夜晚的灯光照亮了湘江大桥，灯火映衬着江面，桥下的江水潺潺流淌，微风带着湘江特有的清新气息，轻轻拂过每个人的脸庞。<br>韦礼安和徐海乔沿着桥的边缘行走，两个人都没有说话，此时，他们之间存在的声音只有江水流淌和风吹树叶。<br>在桥的中间，他们停下脚步，面对着江水，将手臂都搁置在了桥的栏杆上。</p>
-<p>他们的手臂靠得很近，却又靠得很远。</p>
-<p>不远处放起了烟花，徐海乔被烟火所吸引，用手托着脸往那处看着，韦礼安也在看，只是他看的没有那么入神，所以被打断时也没有多少慌张。<br>——韦礼安，我比你大四岁，你知道吗？<br>——我知道。<br>徐海乔转过头，看向韦礼安，接着说了下去。<br>——我演过新版的红楼梦，你唱过舞台剧红楼梦的主题曲，你看，我们很有缘分。<br>话音落下，徐海乔就把头转了回去，如同之前韦礼安在台上做的那样。</p>
-<p>徐海乔不想听韦礼安的回答，而韦礼安，也给不了徐海乔想要的回答。</p>
-<p>韦礼安想：<br>原来是个死局。</p>
-<p>04</p>
-<p>夏秋交际的时节，给晚上的湘江添了些许凉意。<br>那几句对话后，两人谁都没有再开口。<br>就在韦礼安以为他们会一直这样安静下去时，他的肩上一重，韦礼安微微偏头去看，是徐海乔在他肩膀上找了个位置靠下。<br>徐海乔比他高些，这样靠着其实并不舒服，只是他没说，韦礼安也当作不知道。</p>
-<p>在微暗的光线中，徐海乔的头发，像春天的海浪在轻风的拂动下，柔和地摇曳。韦礼安感受下巴的头发触碰带来的痒意，但他没有动，只是笑着轻轻地蹭了蹭对方翘起的额发。</p>
-<p>偷来的时光，他们当了一次普通的情侣。<br>只是他们都清楚，他们不是情侣，也不可能是情侣。</p>
-<p>05</p>
-<p>回去的时候，路灯都没几盏。<br>韦礼安凌晨的航班，自然是在机场外定了酒店休息，只是他执意要把徐海乔送回去才肯放心。</p>
-<p>公寓的门口，徐海乔和韦礼安面对面站着，徐海乔想说些什么，眼泪却先掉了下来，他想去擦，却被对面的人撇开了手，那人曲着手指，把他的眼泪点掉，拉着人进自己的怀里。<br>徐海乔的眼泪落在他的颈边，比长沙的夏天还烫，把韦礼安整个人都烧掉了。<br>——不哭。<br>韦礼安平时不常表露自己的台湾腔，而这次，他是故意这样说的。<br>——徐老师，以后还要好好演戏，让我在屏幕上多多看见你。</p>
-<p>徐老师。<br>这个词语就像是之前所有问题的答案，披荆斩棘的韦礼安还会存在很久，可同他散步的韦礼安只存在于今晚。<br>而在此之后，他们彼此的名字可能就只是躺在联系人列表里，不再联系。</p>
-<p>06</p>
-<p>韦礼安还是要走的，他先一步转了身，越走越快，徐海乔看着那个被路灯的光晕开的背影，想起刚才在桥上自己用余光看韦礼安的画面。<br>那些烟火都是模糊的，只有韦礼安，是清晰的。<br>徐海乔的睫毛跟着他的心思颤了颤，还是忍不住喊了一声。</p>
-<p>——韦礼安！<br>他们离得不远，韦礼安在听到之后瞬间转身看向了他。</p>
-<p>徐海乔看到了，韦礼安也掉了眼泪。<br>他笑了，只是声音里还带着些哽咽。<br>——你说，海鸟能飞过海峡吗？</p>
-<p>路上没什么车辆，只是不远处时不时传来汽车行驶和鸣笛的声音，徐海乔的问题被夹杂进了这些声音里，可韦礼安却听得清楚。<br>韦礼安朝人挥手，就像庆功宴上徐海乔做的那样。<br>——可以的。</p>
-<p>07</p>
-<p>韦礼安的背影最后消失在了长沙的夜色里，一去不再复返，如同他们的结局。<br>戏中人，戏中梦。</p>
-<p>徐海乔想：<br>我好好演戏，你也好好唱歌。</p>
-<p>礼安。</p>
-<p>00</p>
-<p>有些人<br>久久不见<br>却在眼前<br>如同那一天就是这一天<br>且让未来在过去中<br>缠绵</p>
-<p>END</p>
-
-      
-    </div>
-    <footer class="article-footer">
-      <a data-url="http://example.com/2026/05/31/%E6%88%91%E7%9A%84%E7%AC%AC%E4%B8%80%E7%AF%87%E5%8D%9A%E5%AE%A2/" data-id="cuidQ1ZY_IOQqP6r0qYKcTCEo" data-title="似曾" class="article-share-link"><span class="fa fa-share">Share</span></a>
-      
-      
-      
-  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%E6%97%A0%E5%B7%AE/" rel="tag">无差</a></li></ul>
-
-    </footer>
-  </div>
-  
-    
-<nav id="article-nav">
-  
-    <a href="/2026/05/31/%E9%80%81%E6%98%A5%E9%A3%8E/" id="article-nav-newer" class="article-nav-link-wrap">
-      <strong class="article-nav-caption">Newer</strong>
-      <div class="article-nav-title">
-        
-          送春风
-        
-      </div>
-    </a>
-  
-  
-    <a href="/2026/05/31/hello-world/" id="article-nav-older" class="article-nav-link-wrap">
-      <strong class="article-nav-caption">Older</strong>
-      <div class="article-nav-title">Hello World</div>
-    </a>
-  
-</nav>
-
-  
-</article>
-
-
-</section>
-        
-          <aside id="sidebar">
-  
-    
-
-  
-    
-  <div class="widget-wrap">
-    <h3 class="widget-title">Tags</h3>
-    <div class="widget">
-      <ul class="tag-list" itemprop="keywords"><li class="tag-list-item"><a class="tag-list-link" href="/tags/%E4%B9%94%E9%B8%9F/" rel="tag">乔鸟</a></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/%E6%97%A0%E5%B7%AE/" rel="tag">无差</a></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/%E6%97%A0%E5%B7%AE-%E4%B9%94%E9%B8%9F/" rel="tag">无差 乔鸟</a></li></ul>
-    </div>
-  </div>
-
-
-  
-    
-  <div class="widget-wrap">
-    <h3 class="widget-title">Tag Cloud</h3>
-    <div class="widget tagcloud">
-      <a href="/tags/%E4%B9%94%E9%B8%9F/" style="font-size: 15px;">乔鸟</a> <a href="/tags/%E6%97%A0%E5%B7%AE/" style="font-size: 20px;">无差</a> <a href="/tags/%E6%97%A0%E5%B7%AE-%E4%B9%94%E9%B8%9F/" style="font-size: 10px;">无差 乔鸟</a>
-    </div>
-  </div>
-
-  
-    
-  <div class="widget-wrap">
-    <h3 class="widget-title">Archives</h3>
-    <div class="widget">
-      <ul class="archive-list"><li class="archive-list-item"><a class="archive-list-link" href="/archives/2026/05/">May 2026</a></li></ul>
-    </div>
-  </div>
-
-
-  
-    
-  <div class="widget-wrap">
-    <h3 class="widget-title">Recent Posts</h3>
-    <div class="widget">
-      <ul>
-        
-          <li>
-            <a href="/2026/05/31/%E6%9C%AA%E5%91%BD%E5%90%8D/">未命名</a>
-          </li>
-        
-          <li>
-            <a href="/2026/05/31/%E5%87%84%E7%BE%8E%E5%9C%B0/">凄美地</a>
-          </li>
-        
-          <li>
-            <a href="/2026/05/31/%E5%B9%B2%E6%B6%B8%E5%9C%B0/">干涸地</a>
-          </li>
-        
-          <li>
-            <a href="/2026/05/31/%E9%AB%98%E5%8F%B0%E9%AB%98%E5%8F%B0/">高台高台</a>
-          </li>
-        
-          <li>
-            <a href="/2026/05/31/%E6%98%A5%E7%A7%8B/">春秋</a>
-          </li>
-        
-      </ul>
-    </div>
-  </div>
-
-  
-</aside>
-        
-      </div>
-      <footer id="footer">
-  
-  <div class="outer">
-    <div id="footer-info" class="inner">
-      
-      &copy; 2026 John Doe<br>
-      Powered by <a href="https://hexo.io/" target="_blank">Hexo</a>
-    </div>
-  </div>
-</footer>
-
-    </div>
-    <nav id="mobile-nav">
-  
-    <a href="/" class="mobile-nav-link">Home</a>
-  
-    <a href="/archives" class="mobile-nav-link">Archives</a>
-  
-</nav>
-    
-
-
-<script src="/js/jquery-3.6.4.min.js"></script>
-
-
-
-  
-<script src="/fancybox/jquery.fancybox.min.js"></script>
-
-
-
-
-<script src="/js/script.js"></script>
-
-
-
-
-
-  </div>
-</body>
-</html>
+    if page.comments !== false && theme.comments.use
+      - var commentsJsLoad = true
+      !=partial('includes/third-party/comments/index', {}, {cache: true})
