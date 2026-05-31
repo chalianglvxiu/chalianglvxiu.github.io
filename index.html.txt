@@ -1,69 +1,130 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>我的随笔集</title>
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-    body {
-      background: #ffffff;
-      max-width: 700px;
-      margin: 60px auto;
-      padding: 0 20px;
-      font-family: "Times New Roman", serif;
-      color: #222222;
-    }
-    h1 {
-      font-size: 26px;
-      margin-bottom: 40px;
-      font-weight: normal;
-    }
-    ul {
-      list-style: none;
-    }
-    li {
-      margin: 16px 0;
-    }
-    a {
-      text-decoration: none;
-      color: #222222;
-      font-size: 18px;
-    }
-    a:hover {
-      text-decoration: underline;
-    }
-    .date {
-      color: #888888;
-      font-size: 14px;
-      margin-right: 12px;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>文集</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "SimSun", "宋体", serif;
+        }
+        body {
+            background-color: #eee;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* 顶部大图区域 —— 已嵌入你的月相图 */
+        .header-banner {
+            width: 100%;
+            height: 200px;
+            background: url("https://p3-flow-image-sign.byteimg.com/tos-cn-i-a9r32ns0o0/3111901919994440960.png~tplv-a9r32ns0o0-image.image") center/cover no-repeat;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-shadow: 0 0 5px rgba(0,0,0,0.8);
+        }
+        .header-banner h1 {
+            font-size: 36px;
+            font-weight: normal;
+        }
+        .header-banner p {
+            font-size: 18px;
+            margin-top: 5px;
+        }
+
+        .container {
+            display: flex;
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 0 20px;
+            gap: 40px;
+        }
+
+        .main-content {
+            flex: 3;
+        }
+        .year-title {
+            font-size: 16px;
+            color: #888;
+            margin-bottom: 15px;
+        }
+        .post-item {
+            background: #fff;
+            padding: 15px;
+            border-radius: 4px;
+            max-width: 300px;
+        }
+        .post-date {
+            font-size: 14px;
+            color: #666;
+        }
+        .post-title {
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        /* 侧边栏：白色背景，深色文字 */
+        .sidebar {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        .widget {
+            background: #fff; /* 白色背景 */
+            padding: 18px;
+            border-radius: 4px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1); /* 轻微阴影，增加立体感 */
+        }
+        .widget-title {
+            font-size: 16px;
+            color: #333; /* 深色标题 */
+            margin-bottom: 12px;
+        }
+        .widget-content a {
+            display: block;
+            color: #0066cc; /* 蓝色链接 */
+            text-decoration: none;
+            margin: 12px 0;
+            font-size: 18px;
+        }
+        .widget-content a:hover {
+            text-decoration: underline;
+        }
+    </style>
 </head>
 <body>
-  <h1>我的随笔集</h1>
-  <ul>
-    <li><span class="date">2026-05-31</span><a href="/送春风/">送春风</a></li>
-    <li><span class="date">2026-05-31</span><a href="/玻璃珠/">玻璃珠</a></li>
-    <li><span class="date">2026-05-31</span><a href="/终生好友/">终生好友</a></li>
-    <li><span class="date">2026-05-31</span><a href="/皆如所愿/">皆如所愿</a></li>
-    <li><span class="date">2026-05-31</span><a href="/余震/">余震</a></li>
-    <li><span class="date">2026-05-31</span><a href="/睡莲/">睡莲</a></li>
-    <li><span class="date">2026-05-31</span><a href="/月亮沉入不死河/">月亮沉入不死河</a></li>
-    <li><span class="date">2026-05-31</span><a href="/莫比乌斯环/">莫比乌斯环</a></li>
-    <li><span class="date">2026-05-31</span><a href="/过春天/">过春天</a></li>
-    <li><span class="date">2026-05-31</span><a href="/生生/">生生</a></li>
-    <li><span class="date">2026-05-31</span><a href="/惊蛰/">惊蛰</a></li>
-    <li><span class="date">2026-05-31</span><a href="/夜奔/">夜奔</a></li>
-    <li><span class="date">2026-05-31</span><a href="/春秋/">春秋</a></li>
-    <li><span class="date">2026-05-31</span><a href="/高台高台/">高台高台</a></li>
-    <li><span class="date">2026-05-31</span><a href="/干涸地/">干涸地</a></li>
-    <li><span class="date">2026-05-31</span><a href="/凄美地/">凄美地</a></li>
-    <li><span class="date">2026-05-31</span><a href="/未命名/">未命名</a></li>
-  </ul>
+    <div class="header-banner">
+        <h1>文集</h1>
+        <p>我的生命不过是温柔的疯狂</p>
+    </div>
+
+    <div class="container">
+        <div class="main-content">
+            <div class="year-title">2026</div>
+            <div class="post-item">
+                <div class="post-date">5月 31</div>
+                <div class="post-title">生生</div>
+            </div>
+        </div>
+
+        <!-- 侧边栏：仅 短篇 / 中篇 / 长篇 -->
+        <div class="sidebar">
+            <div class="widget">
+                <div class="widget-title">小说分类</div>
+                <div class="widget-content">
+                    <a href="#">短篇</a>
+                    <a href="#">中篇</a>
+                    <a href="#">长篇</a>
+                </div>
+            </div>
+        </div>
+    </div>
 </body>
 </html>
